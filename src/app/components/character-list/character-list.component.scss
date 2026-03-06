@@ -1,0 +1,32 @@
+.character-list-container {
+    padding: 2rem 1rem;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: #fff;
+    text-align: center;
+    margin-bottom: 2.5rem;
+    font-size: 2.5rem;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.7);
+    position: relative;
+}
+
+h2::after {
+    content: '';
+    width: 120px;
+    height: 4px;
+    background: #ff4444;
+    position: absolute;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.8rem;
+}

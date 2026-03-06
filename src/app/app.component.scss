@@ -1,0 +1,53 @@
+.app-container {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+    color: white;
+    padding-bottom: 4rem;
+}
+
+.hero {
+    text-align: center;
+    padding: 4rem 1rem 3rem;
+    background: url('https://images.alphacoders.com/135/thumb-1920-1357154.png') center/cover no-repeat;
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+}
+
+.hero h1 {
+    position: relative;
+}
+
+h1 {
+    font-size: 3.8rem;
+    margin: 0 0 1rem;
+    text-shadow: 0 6px 12px black;
+}
+
+.expand-section {
+    text-align: center;
+    margin: 3rem 0;
+}
+
+.expand-btn {
+    background: #e63946;
+    color: white;
+    border: none;
+    padding: 1rem 2.2rem;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 8px 20px rgba(230,57,70,0.4);
+}
+
+.expand-btn:hover {
+    background: #d00000;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(230,57,70,0.6);
+}

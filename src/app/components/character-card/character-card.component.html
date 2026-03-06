@@ -1,0 +1,23 @@
+<article class="character-card">
+    <div class="card-image">
+        <img [src]="character.image" [alt]="character.name" />
+    </div>
+    
+    <div class="card-content">
+        <header>
+            <h3>{{ character.name }}</h3>
+            <span class="race-gender">{{ character.race }} - {{ character.gender }}</span>
+        </header>
+        
+        <div class="power-levels">
+            <div class="ki">
+                <span class="label">Base KI:</span>
+                <span class="value">{{ character.ki || 'Desconocido' }}</span>
+            </div>
+            <div class="ki max">
+                <span class="label">Total KI:</span>
+                <span class="value">{{ character.maxKi || 'Desconocido' }}</span>
+            </div>
+        </div>
+    </div>
+</article>

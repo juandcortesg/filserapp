@@ -1,0 +1,9 @@
+<section class="character-list-container">
+    <h2>{{ title }}</h2>
+    <div class="grid">
+        <app-character-card
+        *ngFor="let char of characters"
+        [character]="char">
+        </app-character-card>
+    </div>
+</section>
